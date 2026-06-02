@@ -1,10 +1,10 @@
 cff-version: 1.2.0
 message: "If you use this cookbook, please cite it as below."
 authors:
-  - family-names: Hampapura
-    given-names: Harsha R.
-    orcid: https://orcid.org/0000-0002-2449-9032
-    website: https://github.com/hrhampapura
+  - family-names: Doe
+    given-names: John
+    orcid: https://orcid.org/0000-0000-0000-0000
+    website: https://github.com/johndoe
     affiliation: NCAR
 
   - family-names: Hoelzemann
